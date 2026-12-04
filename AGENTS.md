@@ -1,0 +1,2 @@
+# Showcase rules
+This is an independent simplified portfolio adaptation. Never import commercial ranking, verification, advertising pricing, private documents or commercial history. PostgreSQL only. Decimal prices, CSRF and ownership checks are mandatory. All data is fictional; no external contact or payment integrations. No open-source licence granted. Run checks, migrations and tests before packaging. Publication requires owner review.
